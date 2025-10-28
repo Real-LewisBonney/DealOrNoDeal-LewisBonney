@@ -1,0 +1,14 @@
+H:\Programming-1\LewisBonney\bin\Debug\net8.0\LewisBonney.exe
+H:\Programming-1\LewisBonney\bin\Debug\net8.0\LewisBonney.deps.json
+H:\Programming-1\LewisBonney\bin\Debug\net8.0\LewisBonney.runtimeconfig.json
+H:\Programming-1\LewisBonney\bin\Debug\net8.0\LewisBonney.dll
+H:\Programming-1\LewisBonney\bin\Debug\net8.0\LewisBonney.pdb
+H:\Programming-1\LewisBonney\obj\Debug\net8.0\LewisBonney.GeneratedMSBuildEditorConfig.editorconfig
+H:\Programming-1\LewisBonney\obj\Debug\net8.0\LewisBonney.AssemblyInfoInputs.cache
+H:\Programming-1\LewisBonney\obj\Debug\net8.0\LewisBonney.AssemblyInfo.cs
+H:\Programming-1\LewisBonney\obj\Debug\net8.0\LewisBonney.csproj.CoreCompileInputs.cache
+H:\Programming-1\LewisBonney\obj\Debug\net8.0\LewisBonney.dll
+H:\Programming-1\LewisBonney\obj\Debug\net8.0\refint\LewisBonney.dll
+H:\Programming-1\LewisBonney\obj\Debug\net8.0\LewisBonney.pdb
+H:\Programming-1\LewisBonney\obj\Debug\net8.0\LewisBonney.genruntimeconfig.cache
+H:\Programming-1\LewisBonney\obj\Debug\net8.0\ref\LewisBonney.dll
