@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "H:\\Programming-1\\LewisBonney\\LewisBonney.csproj": {}
+    "H:\\DealOrNoDeal-LewisBonney\\LewisBonney\\LewisBonney.csproj": {}
   },
   "projects": {
-    "H:\\Programming-1\\LewisBonney\\LewisBonney.csproj": {
+    "H:\\DealOrNoDeal-LewisBonney\\LewisBonney\\LewisBonney.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "H:\\Programming-1\\LewisBonney\\LewisBonney.csproj",
+        "projectUniqueName": "H:\\DealOrNoDeal-LewisBonney\\LewisBonney\\LewisBonney.csproj",
         "projectName": "LewisBonney",
-        "projectPath": "H:\\Programming-1\\LewisBonney\\LewisBonney.csproj",
+        "projectPath": "H:\\DealOrNoDeal-LewisBonney\\LewisBonney\\LewisBonney.csproj",
         "packagesPath": "C:\\Users\\bonnla1\\.nuget\\packages\\",
-        "outputPath": "H:\\Programming-1\\LewisBonney\\obj\\",
+        "outputPath": "H:\\DealOrNoDeal-LewisBonney\\LewisBonney\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"

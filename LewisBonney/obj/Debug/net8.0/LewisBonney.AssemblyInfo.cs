@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("LewisBonney")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+c09f55f7b1eeae2710758ce3d64bf74c2a8ed7ed")]
 [assembly: System.Reflection.AssemblyProductAttribute("LewisBonney")]
 [assembly: System.Reflection.AssemblyTitleAttribute("LewisBonney")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
